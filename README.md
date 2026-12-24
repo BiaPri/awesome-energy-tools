@@ -121,6 +121,7 @@ a review of open-source datasets, models and tool](https://doi.org/10.1016/j.rse
 - [demandlib](https://github.com/oemof/demandlib)
 
 ### Storage
+- [power-electronics-calculators](https://github.com/mosser200/power-electronics-calculators) - Open-source Python reference library (MIT) for BESS sizing, data center backup batteries, cell thermal/balancing/C-rate, PV strings, and power converter calculations (companion web tools: [yasser-engineering.com/tools/](https://yasser-engineering.com/tools/)).
 
 ### Heat_Demand
 - [Demand.ninja](https://demand.ninja/)
